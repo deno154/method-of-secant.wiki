@@ -10,7 +10,7 @@ Welcome to the method-of-secant wiki!
 
 ## **Структура GIT**
 
-[photo]
+![git](images/git.png)
 
 **Ответственный за Git**: Архаров Денис.
 
