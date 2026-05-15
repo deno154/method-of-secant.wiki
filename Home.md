@@ -72,7 +72,7 @@ _Обработка ошибок_:
 
 ## **Диаграмма классов для сервера**:
 
-![diagram](/images/diagram)
+![diagram](images/diagram.jpg)
 
 ---
 
